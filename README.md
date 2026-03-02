@@ -1,1 +1,1 @@
-Deply https://diegonyv.github.io/JavaScript-Desafio2/
+Deploy https://diegonyv.github.io/JavaScript-Desafio2/
